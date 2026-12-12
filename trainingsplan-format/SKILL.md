@@ -34,6 +34,9 @@ Vor dem Schreiben eines Plans die Regeln aus einer dieser Quellen lesen, nicht a
 **Ausgabe:** nur die `plan.md`, ohne Text davor oder danach. Im Chat als ein Markdown-Codeblock, in Claude Code als
 Datei. Erklärungen zum Plan gehören vorher ins Gespräch oder in den Abschnitt `## Hinweise für den Coach`.
 
+**Was inhaltlich in den Plan gehört** (Phase, Verteilung, Intensität, Steigerung, Koppeltraining) regelt der
+Skill `triathlon-coach`. Beide zusammen verwenden: erst den Inhalt klären, dann in dieses Format schreiben.
+
 **Inhaltliche Regeln, die der Nutzer festgelegt hat:**
 
 - **Pulszonen genau aus Strava.** Die Grenzen stehen im Export unter «Athlet». Keine eigenen Zonen ausrechnen, keine
