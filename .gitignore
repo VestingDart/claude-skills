@@ -2,3 +2,6 @@
 # Gehoeren nicht ins Repo: werden bei jeder Installation neu geholt und
 # wuerden bei Updates nur Konflikte erzeugen.
 synced/
+
+# Python-Bytecode aus Skripten
+__pycache__/
