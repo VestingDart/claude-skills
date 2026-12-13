@@ -1,19 +1,16 @@
 ---
 name: ki-sicherheitsfehler
 description: >
-  Verhindert die typischen Fehler, die ein Sprachmodell bei Sicherheit, Datenschutz und Datenbanken
-  macht: Tracking und Cookies ohne Einwilligung, Google Fonts/YouTube/Maps ohne Zustimmung geladen,
-  Cookie-Banner ohne gleichwertiges "Ablehnen", personenbezogene Daten in Logs, Passwörter mit
-  SHA256/MD5 statt bcrypt/argon2, Tokens im localStorage, Math.random für Tokens, SQL per
-  String-Zusammenbau, Supabase/Firebase ohne Zugriffsregeln, Secrets im Code oder im Frontend
-  (VITE_/NEXT_PUBLIC_), und Fehler "beheben", indem man Prüfungen abschaltet (CORS *, TLS-Prüfung
-  aus, chmod 777, RLS aus). Nutze diesen Skill IMMER, bevor Code gebaut oder geändert wird, der
-  Login, Registrierung, Passwörter, Sessions, Cookies, Tracking/Analytics, Formulare mit
-  persönlichen Daten, Datenbanken, Uploads, Zahlungen, E-Mails oder externe Einbindungen betrifft,
-  auch wenn Sicherheit nicht erwähnt wird. Ebenfalls bei "ist das DSGVO-konform", "brauche ich
-  einen Cookie-Banner", "Datenschutz prüfen", "typische KI-Fehler", "speichere das sicher".
-  Nicht für die nachträgliche Prüfung auf ausnutzbare Lücken (dafür security-watchdog) und nicht
-  für reine UI ohne Daten.
+  Verhindert typische KI-Fehler bei Sicherheit, Datenschutz und Datenbanken: Tracking und Cookies
+  ohne Einwilligung, Google Fonts/YouTube/Maps ohne Zustimmung, Cookie-Banner ohne gleichwertiges
+  "Ablehnen", persönliche Daten in Logs, Passwörter mit SHA256/MD5 statt bcrypt/argon2, Tokens im
+  localStorage, Math.random für Tokens, SQL per String-Zusammenbau, Supabase/Firebase ohne
+  Zugriffsregeln, Secrets im Code oder im Frontend, und Fehler "beheben" durch Abschalten von
+  Prüfungen (CORS *, TLS aus, chmod 777, RLS aus). Nutze ihn IMMER, bevor Code für Login,
+  Passwörter, Sessions, Cookies, Tracking, Formulare mit persönlichen Daten, Datenbanken, Uploads,
+  Zahlungen oder externe Einbindungen entsteht, auch ohne dass Sicherheit erwähnt wird; ebenso bei
+  "ist das DSGVO-konform", "brauche ich einen Cookie-Banner", "speichere das sicher". Nicht für die
+  nachträgliche Lückensuche (security-watchdog).
 ---
 
 # KI-Sicherheitsfehler vermeiden
