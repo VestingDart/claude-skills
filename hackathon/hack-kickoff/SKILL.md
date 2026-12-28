@@ -37,28 +37,32 @@ ob eine Idee grundsätzlich taugt (→ idea-challenger); für einzelne Ideen wä
    (vorbereiteter Code erlaubt? Pflicht-APIs? Abgabeformat?). Fehlt etwas, höchstens drei
    gebündelte Rückfragen. Danach mit benannten Annahmen weiter (z. B. "Kriterien gleich
    gewichtet", "Abgabe = Ende des Events").
-2. **Kriterien gewichten.** Nennt die Jury Prozente, übernehmen. Sonst schätzen und als Annahme
+2. **Datenlage klären.** Vor der Ideenwahl den Challenge-Geber fragen: Welche Daten dürfen wir
+   wirklich verwenden? Dürfen sie an externe KI-APIs oder in die Cloud? Was würde das Projekt
+   intern stoppen (Datenschutz, Compliance)? Ist etwas verboten oder unklar: Mock-Daten
+   (mock-data-gen) oder lokales Modell einplanen. Keine echten Personendaten ohne Freigabe.
+3. **Kriterien gewichten.** Nennt die Jury Prozente, übernehmen. Sonst schätzen und als Annahme
    markieren. Pro Kriterium eine Zeile: *Was muss die Jury in der Demo sehen, damit es Punkte
    gibt?* Das ist die eigentliche Übersetzung, die Gewichtung allein hilft beim Bauen nicht.
-3. **Problem in einem Satz.** Form: "Für ‹wen› löst ‹Projekt› ‹Problem›, indem ‹Kern›." Passt
+4. **Problem in einem Satz.** Form: "Für ‹wen› löst ‹Projekt› ‹Problem›, indem ‹Kern›." Passt
    es nicht in einen Satz, ist der Scope zu gross. Dann zuerst das kürzen.
-4. **Features gegen Kriterien prüfen.** Alle Ideen sammeln und jedem Feature ein Kriterium
+5. **Features gegen Kriterien prüfen.** Alle Ideen sammeln und jedem Feature ein Kriterium
    zuordnen. Ein Feature ohne Kriterium kommt auf die Streichliste, mit Grund. Unsichtbares
    (eigene Auth, Admin-Panel, Einstellungen) landet fast immer dort.
-5. **MVP von Stretch trennen.** MVP = der kleinste Satz an Features, der *einen* Demo-Pfad
+6. **MVP von Stretch trennen.** MVP = der kleinste Satz an Features, der *einen* Demo-Pfad
    durchgehend trägt: vom Einstieg bis zum Moment, in dem die Jury versteht, warum es
    funktioniert. Stretch nach Punkte pro Aufwand sortieren, jeweils mit Bedingung ("nur wenn
    der Demo-Pfad bis Checkpoint 2 läuft").
-6. **Rollen nach Stärken verteilen**, nicht nach Wunsch. Jede Person hat eine Hauptaufgabe und
+7. **Rollen nach Stärken verteilen**, nicht nach Wunsch. Jede Person hat eine Hauptaufgabe und
    eine Zweitaufgabe. Von Anfang an je eine Person benennen für: Pitch/Demo und Abgabe
    (Devpost, Video, README). Bei zwei oder weniger Personen Rollen zusammenlegen und das sagen.
-7. **Zeitplan rückwärts ab Abgabe.** Reihenfolge von hinten:
+8. **Zeitplan rückwärts ab Abgabe.** Reihenfolge von hinten:
    Abgabe ← **Puffer** (10–15 % der Gesamtzeit, mindestens 1 h) ← Abgabe-Material (Pitch,
    Video, Devpost, README) ← **Feature-Freeze** (bei etwa 70–75 % der Zeit) ← Bauen ← Setup.
    Checkpoints alle 3–4 Stunden mit derselben Frage: Läuft der Demo-Pfad? Bei Events über
    24 h Schlaf einplanen. Übermüdete Teams bauen in der letzten Nacht die meisten Bugs.
-8. **Top-3-Risiken** mit Gegenmassnahme benennen. Typisch: unbekannte API, Zugang zu Daten,
-   Deployment, Person fällt aus, Sponsor-Key kommt zu spät.
+9. **Top-3-Risiken** mit Gegenmassnahme benennen. Typisch: unbekannte API, Zugang zu Daten,
+   Deployment, Person fällt aus, Sponsor-Key kommt zu spät, Datenschutz blockiert die Idee.
 
 ## Ausgabeformat
 
@@ -97,6 +101,12 @@ Eine Seite, als Markdown. Auf Wunsch als `PLAN.md` ins Projekt-Repo, aber nur na
 | ‹Zeit› | Abgabe-Material | Pitch, Video, Devpost, README |
 | ‹Zeit› | Puffer | – |
 | ‹Zeit› | **Abgabe** | |
+
+## Datenlage
+- **Erlaubt:** …
+- **Verboten:** …
+- **Offen:** …
+- **Ansprechperson:** ‹Name, Kontakt›
 
 ## Risiken (Top 3)
 | Risiko | Gegenmassnahme |
